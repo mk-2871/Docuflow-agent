@@ -1,0 +1,44 @@
+NORTHSTAR COMMERCIAL PROPERTY POLICY CONFIGURATION
+Version: 3.2
+Owner: Enterprise Insurance Operations
+
+SECTION 1 - Eligibility
+The policy is available to commercial properties in the United States with a replacement
+cost between $250,000 and $25,000,000. Properties used primarily for manufacturing,
+chemical processing, or vacant land are not eligible for this product. A property must
+have a verified physical address and an active fire-protection inspection dated within
+the previous 12 months.
+
+SECTION 2 - Coverage limits
+The standard building limit is $5,000,000 per location. A policy may be configured up
+to $10,000,000 per location only after underwriting approval. Business interruption
+coverage is capped at 12 months of actual loss sustained. The base deductible is $2,500;
+deductibles above $25,000 require underwriting approval.
+
+SECTION 3 - Required application data
+Every submission must include the named insured's legal name, tax identifier, property
+address, year built, construction type, occupancy, replacement cost, requested building
+limit, and the most recent fire-protection inspection date. Missing required data must
+be referred to an underwriter; the system must not infer missing values.
+
+SECTION 4 - Configuration validation
+The requested building limit must not exceed the documented replacement cost. Limits
+above $5,000,000 per location require an approval reference from an authorized
+underwriter. If the approval reference is absent, configuration validation must fail
+with reason code UW_APPROVAL_REQUIRED. A requested deductible above $25,000 also
+requires an approval reference.
+
+SECTION 5 - Exclusions and review
+Flood and earthquake coverage are not included in the standard product and must not be
+represented as included. Any request to add either coverage must be referred to a
+licensed underwriter. Conflicting property data, an unverified address, or a fire
+inspection older than 12 months requires manual review. This specification does not
+define premium rates, state-specific endorsements, or claim settlement decisions;
+questions about those subjects must be referred to a licensed underwriter.
+
+SECTION 6 - Audit and output
+Each configuration decision must retain the source document identifier, the applicable
+requirement section, the decision timestamp, and any underwriter approval reference.
+Validation output must contain a decision, machine-readable reason codes, and citations
+to the requirement sections used. A decision without source evidence must be marked
+REVIEW_REQUIRED.

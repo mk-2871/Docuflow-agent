@@ -1,0 +1,8 @@
+langgraph==0.2.76
+pydantic==2.10.6
+pytest==8.3.4
+python-dotenv==1.0.1
+openai==1.61.1
+anthropic==0.45.2
+scikit-learn==1.6.1
+mcp==1.9.4

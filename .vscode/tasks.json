@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Docuflow MCP server",
+			"type": "shell",
+			"command": ".venv/bin/python",
+			"args": [
+				"-m",
+				"src.mcp_server"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
